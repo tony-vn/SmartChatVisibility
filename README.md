@@ -18,9 +18,9 @@ I recommend using the plugin with another Dalamud plugin, HUD Manager, to hide t
 
 ### Chat Visibility
 - **Automatic Hiding** - Automatically hide the chat window when inactive.
-- **Pin Chat Open** — Keep the chat window permanently visible until unpinned.
-- **Hide Delay** — Customize how long chat remains visible after activity (100–10,000 ms).
-- **Hover Padding** — Adjust the mouse detection area surrounding the chat window (0–60 pixels).
+- **Pin Chat Open** - Keep the chat window permanently visible until unpinned.
+- **Hide Delay** - Customize how long chat remains visible after activity (100–10,000 ms).
+- **Hover Padding** - Adjust the mouse detection area surrounding the chat window (0–60 pixels).
 
 ### Chat Channel Notifications
 Choose which chat channels automatically reveal the chat window when a message is sent or received:
