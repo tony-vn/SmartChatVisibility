@@ -1,6 +1,8 @@
 # SmartChatVisibility
 [![Downloads](https://img.shields.io/github/downloads/tony-vn/SmartChatVisibility/total?color=brightgreen)](https://github.com/tony-vn/SmartChatVisibility/releases)
 
+![Smart Chat Visibility in-game demo of the hover feature](assets/smartchatvisibility_demo.gif)
+
 SmartChatVisibility is a XivLauncher/Dalamud plugin for Final Fantasy XIV that hides the chat window, allows users to configure what incoming messages should prompt the chat to show, and set a delay for when it should disappear. The plugin also allows users to hover their mouse over the chat window to make it appear.
 
 It's made with the intention of providing a more immersive gameplay experience by de-cluttering a part of the UI.
