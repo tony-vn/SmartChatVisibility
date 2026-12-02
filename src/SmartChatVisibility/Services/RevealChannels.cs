@@ -1,7 +1,6 @@
 using System;
 using System.Collections.Generic;
 using Dalamud.Game.Text;
-using Dalamud.Bindings.ImGui;
 
 namespace SmartChatVisibility;
 
@@ -67,26 +66,5 @@ public sealed unsafe partial class Plugin
         config.RevealChannels = next;
         Save();
         Log.Information("SmartChatVisibility: channel {Channel} reveal {State}.", kind, next.Contains(kind) ? "enabled" : "disabled");
-    }
-
-    private void DrawChannelCheckboxes(int start, int count)
-    {
-        for (var i = start; i < start + count; i++)
-        {
-            var option = RevealChannelOptions[i];
-            var selected = IsRevealChannelEnabled(option.Kind);
-            if (ImGui.Checkbox($"{option.Label}###RevealChannel{(ushort)option.Kind}", ref selected))
-                QueueSettingsCommand($"channel {option.Kind} {(selected ? "on" : "off")}");
-        }
-    }
-
-    private void DrawRevealChannelSettings()
-    {
-        ImGui.TextUnformatted("Reveal chat on messages from selected channels");
-        ImGui.TextWrapped("Incoming and outgoing messages use the existing hide delay. Changes save immediately.");
-        if (ImGui.CollapsingHeader("General chat channels")) DrawChannelCheckboxes(0, 11);
-        if (ImGui.CollapsingHeader("Linkshells")) DrawChannelCheckboxes(11, 8);
-        if (ImGui.CollapsingHeader("Cross-world Linkshells")) DrawChannelCheckboxes(19, 8);
-        ImGui.TextWrapped($"Enabled: {EnabledChannelNames()}");
     }
 }

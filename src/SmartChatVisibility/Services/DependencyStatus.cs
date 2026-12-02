@@ -110,14 +110,4 @@ public sealed unsafe partial class Plugin
             dependencyHint = "Dependency check could not complete. It will retry automatically.";
         }
     }
-
-    private void DrawDependencyStatus()
-    {
-        RefreshDependencyStatus();
-        ImGui.TextUnformatted("Dependencies");
-        ImGui.TextColored(simpleTweaksColor, $"SimpleTweaks: {simpleTweaksStatus}");
-        ImGui.TextColored(hideChatColor, $"Hide Chat: {hideChatStatus}");
-        if (!string.IsNullOrEmpty(dependencyHint)) ImGui.TextWrapped(dependencyHint);
-        ImGui.TextWrapped("Keep 'Hide Chat Automatically' disabled in SimpleTweaks.");
-    }
 }
