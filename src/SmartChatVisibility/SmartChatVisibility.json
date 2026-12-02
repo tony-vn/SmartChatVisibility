@@ -1,0 +1,7 @@
+{
+  "Name": "Smart Chat Visibility",
+  "Author": "tony-vn",
+  "Punchline": "See more of Eorzea by only showing FFXIV chat during typing, hover, and selected chat channels.",
+  "Description": "Automatically hides the chat window and intelligently reveals it based on configurable triggers and user interactions, providing a more immersive gameplay experience without sacrificing access to chat.",
+  "RepoUrl": "https://github.com/tony-vn/SmartChatVisibility"
+}

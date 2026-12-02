@@ -12,7 +12,7 @@
 
     <AssemblyName>SmartChatVisibility</AssemblyName>
 
-    <Punchline>Immersion by only showing FFXIV chat during typing, hover, and selected chat channels.</Punchline>
+    <Punchline>See more of Eorzea by only showing FFXIV chat during typing, hover, and selected chat channels.</Punchline>
 
     <Description>Hides chat when idle, reveals it on mouse hover or messages from selected chat channels, and preserves native chat input and tab interactions. Requires SimpleTweaks' Hide Chat command.</Description>
 
