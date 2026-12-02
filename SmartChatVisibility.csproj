@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+
+  <PropertyGroup>
+
+    <Version>0.1.10.0</Version>
+
+    <Author>tony-vn</Author>
+
+    <Name>Smart Chat Visibility</Name>
+
+    <AssemblyName>SmartChatVisibility</AssemblyName>
+
+    <Punchline>Immersion by only showing FFXIV chat during typing, hover, and selected chat channels.</Punchline>
+
+    <Description>Hides chat when idle, reveals it on mouse hover or messages from selected chat channels, and preserves native chat input and tab interactions. Requires SimpleTweaks' Hide Chat command.</Description>
+
+    <Tags>chat;visibility;ui</Tags>
+
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+	
+	<SuppressImplicitGitSourceLink>true</SuppressImplicitGitSourceLink>
+
+  </PropertyGroup>
+
+</Project>
+
