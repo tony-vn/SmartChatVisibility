@@ -14,7 +14,7 @@ I recommend using the plugin with another Dalamud plugin, HUD Manager, to hide t
   
 ## Configurable Settings
 
-<img alt="SmartChatVisibility configuration window showing its settings" src="screenshots/settings.png" />
+<img alt="SmartChatVisibility configuration window showing its settings" src="assets/screenshots/settings.png" />
 
 ### Chat Visibility
 - **Automatic Hiding** - Automatically hide the chat window when inactive.
